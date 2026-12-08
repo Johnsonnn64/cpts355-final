@@ -1,8 +1,8 @@
 # Mini SQL
 
-A lightweight, read-only SQL interpreter written in Rust for the CPT_S 355 final project. Mini SQL executes simple SQL queries against CSV files without relying on an existing database engine.
+A lightweight, read-only SQL interpreter in development for the CPT_S 355 final project. Mini SQL is written in Rust and designed to query CSV files directly.
 
-## Features
+## Planned features
 
 - Load CSV files as tables.
 - Select all or specific columns using `SELECT` and `FROM`.
@@ -18,15 +18,15 @@ Install Rust and Cargo, then run from the project root:
 cargo run -- ./data
 ```
 
-Place CSV files with header rows in the `data/` directory. For example, `students.csv` is accessible as the `students` table.
+The CLI defaults to `./data` when you omit the directory argument. Try `.help` or inspect the lexer with `.tokens SELECT name FROM students WHERE gpa >= 3.5;`. Enter `.exit` to quit.
+
+The sample CSV is `data/students.csv`. When query execution is implemented, `FROM students` will refer to that file. These examples show the planned syntax.
 
 ```sql
 SELECT * FROM students;
 SELECT name, gpa FROM students WHERE gpa >= 3.5;
 SELECT name FROM students WHERE major = 'CS';
 ```
-
-Enter `.exit` to quit.
 
 ## Architecture
 
@@ -46,4 +46,4 @@ SQL Input -> Lexer -> Parser (AST) -> Evaluator -> Results
 
 See [MINI_SQL_PLAN.md](MINI_SQL_PLAN.md) for the implementation specification.
 
-**Status:** In development. The features and usage above describe the intended MVP.
+**Status:** The lexer and interactive shell are implemented. SQL parsing, CSV loading, and evaluation have shared interfaces and are pending implementation.
