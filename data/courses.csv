@@ -1,0 +1,21 @@
+course_id,course_name,department,credits,enrollment,capacity
+101,Introduction to Programming,Computer Science,3,42,50
+102,Data Structures,Computer Science,4,35,40
+103,Programming Languages,Computer Science,3,28,35
+104,Database Systems,Computer Science,3,40,40
+105,Software Engineering,Computer Science,3,32,40
+106,Calculus I,Mathematics,4,85,100
+107,Linear Algebra,Mathematics,3,45,50
+108,Optimization,Mathematics,3,22,30
+109,Probability,Mathematics,3,38,50
+110,General Chemistry,Chemistry,4,90,100
+111,Organic Chemistry,Chemistry,4,48,60
+112,Physical Chemistry,Chemistry,3,18,25
+113,General Physics,Physics,4,70,80
+114,Modern Physics,Physics,3,24,30
+115,Mechanics,Physics,4,36,40
+116,Microeconomics,Economics,3,65,75
+117,Macroeconomics,Economics,3,58,75
+118,Econometrics,Economics,4,26,30
+119,Technical Writing,English,3,25,25
+120,American Literature,English,3,19,30
