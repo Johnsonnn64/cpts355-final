@@ -68,8 +68,6 @@ pub fn load_table(directory: &Path, table_name: &str) -> Result<Table, String> {
 }
 
 fn is_valid_table_name(name: &str) -> bool {
-    // TODO
-
     let mut chars = name.chars();
 
     // retrieve the first character
