@@ -84,7 +84,7 @@ fn write_help(output: &mut impl Write) -> io::Result<()> {
          Commands\n  \
          .help            Show this help\n  \
          .tokens <query>  Show the query tokens\n  \
-         .ast <query>     Show the AST (parser pending)\n  \
+         .ast <query>     Show the AST\n  \
          .exit            Quit"
     )
 }
